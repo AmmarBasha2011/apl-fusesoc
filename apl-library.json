@@ -1,0 +1,20 @@
+{
+  "name": "fusesoc",
+  "package": "fusesoc",
+  "version": "1.0.0",
+  "title": "مكتبة fusesoc — مكتبة fusesoc للغة APL للغة APL",
+  "description": "مكتبة fusesoc للغة APL. كلمات عربية للغة APL تلف حزمة fusesoc.",
+  "entry": "fusesoc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fusesoc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fusesoc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fusesoc"
+}
