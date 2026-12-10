@@ -3,7 +3,7 @@
  "package": "fusesoc",
  "version": "1.0.0",
  "title": "مكتبة fusesoc للغة APL",
- "description": "مكتبة fusesoc للغة APL. كلمات عربية للغة APL تلف حزمة fusesoc.",
+ "description": "إدارة حزم شيفرة HDL وبنائها بأسماء عربية: إضافة المكتبات وكتابة الإعداد.",
  "entry": "fusesoc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
